@@ -8,8 +8,10 @@ A small desktop widget for Windows and macOS to view and manage your Google Task
 
 | | 설치 파일 |
 |---|---|
-| 🪟 **Windows** (10/11) | [TasksWidget-3.0.0-x64-setup.exe](https://github.com/tjdwns4570/tasks-desktop-widget-downloads/releases/download/app-3.0.0/TasksWidget-3.0.0-x64-setup.exe) |
-| 🍎 **Mac** (macOS 11 이상, Intel·Apple 칩 모두) | [TasksWidget-3.0.0-universal.dmg](https://github.com/tjdwns4570/tasks-desktop-widget-downloads/releases/download/app-3.0.0/TasksWidget-3.0.0-universal.dmg) |
+| 🪟 **Windows** (10/11) | [TasksWidget-Setup.exe](https://github.com/tjdwns4570/tasks-desktop-widget-downloads/releases/latest/download/TasksWidget-Setup.exe) |
+| 🍎 **Mac** (macOS 11 이상, Intel·Apple 칩 모두) | [TasksWidget-Mac.dmg](https://github.com/tjdwns4570/tasks-desktop-widget-downloads/releases/latest/download/TasksWidget-Mac.dmg) |
+
+위 링크는 항상 최신 버전을 받아요.
 
 한 번 설치하면 새 버전은 위젯이 알려 주고 **자동으로 업데이트**돼요. 다시 받을 필요가 없어요.
 Once installed, the widget updates itself.
